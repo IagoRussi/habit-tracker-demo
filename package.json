@@ -1,0 +1,13 @@
+{
+  "name": "habit-tracker",
+  "version": "0.1.0",
+  "description": "App simples de acompanhamento de hábitos diários",
+  "main": "src/habit.ts",
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
