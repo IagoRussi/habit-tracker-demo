@@ -1,10 +1,10 @@
 ---
 name: grilling
-description: Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases.
+description: Entrevistar o usuário implacavelmente sobre um plano ou design. Use quando o usuário quiser estressar um plano antes de construir, ou usar qualquer frase-gatilho tipo 'grill'.
 ---
 
-Interview me relentlessly about every aspect of this plan until we reach a shared understanding. Walk down each branch of the design tree, resolving dependencies between decisions one-by-one. For each question, provide your recommended answer.
+Me entreviste implacavelmente sobre cada aspecto deste plano até chegarmos a um entendimento compartilhado. Percorra cada ramo da árvore de decisão, resolvendo as dependências entre decisões uma de cada vez. Para cada pergunta, dê sua resposta recomendada.
 
-Ask the questions one at a time, waiting for feedback on each question before continuing. Asking multiple questions at once is bewildering.
+Faça as perguntas uma de cada vez, esperando o feedback de cada uma antes de continuar. Fazer várias perguntas ao mesmo tempo é confuso.
 
-If a question can be answered by exploring the codebase, explore the codebase instead.
+Se uma pergunta puder ser respondida explorando o código, explore o código em vez de perguntar.

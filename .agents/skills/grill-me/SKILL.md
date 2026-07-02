@@ -1,7 +1,7 @@
 ---
 name: grill-me
-description: A relentless interview to sharpen a plan or design.
+description: Uma entrevista implacável para afiar um plano ou design.
 disable-model-invocation: true
 ---
 
-Run a `/grilling` session.
+Rode uma sessão de `/grilling`.
